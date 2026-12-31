@@ -1,5 +1,5 @@
 // Deployment settings. Use public HTTPS URLs for the ZIP and both checkout pages.
-const CHECKOUT_URL_INTL = "";
+const CHECKOUT_URL_INTL = "https://dubsyncpro.gumroad.com/l/studio";
 const CHECKOUT_URL_BR = "";
 const DOWNLOAD_ZIP_URL = "https://github.com/darkk2493/dubsync-pro/releases/download/v1.0.0/DubSync-Pro-1.0.0-Windows-x64.zip";
 const FFMPEG_SOURCE_URL = ""; // Optional mirror of the complete corresponding sources.
@@ -69,8 +69,8 @@ const questions=[
  'Analysis, export and license validation run locally on Windows x64. No upload is required. Downloading the app, paying and receiving the key by email require internet access.',
  'Análise, exportação e validação da licença ocorrem localmente no Windows x64, sem enviar sua mídia. Você usa a internet para baixar, pagar e receber a chave por e-mail.'],
  ['How do activation and refunds work?','Como funcionam a ativação e o reembolso?',
- 'Your activation key appears on screen immediately after payment and is also sent by email. Paste it into DubSync Pro. One license covers one holder and up to two personal computers for version 1.x. Email support with your order number to request a refund. The policy provides 7 days in Brazil and 14 days in the EU, even after activation, without limiting more favorable rights.',
- 'Assim que o pagamento é confirmado, a chave de ativação aparece imediatamente na tela e também é enviada por e-mail. Cole a chave no DubSync Pro. Uma licença cobre um titular e até dois computadores pessoais na versão 1.x. Para pedir reembolso, envie o número do pedido ao suporte. A política prevê 7 dias no Brasil e 14 dias na UE, mesmo após ativação, preservando direitos mais favoráveis.']
+ 'Once your payment is confirmed, you get immediate access to the instructions page. Your personal activation key (DSP1-...) is sent to the email address you used for your purchase. Paste it into DubSync Pro. One license covers one holder and up to two personal computers for version 1.x. Email support with your order number to request a refund. The policy provides 7 days in Brazil and 14 days in the EU, even after activation, without limiting more favorable rights.',
+ 'Após a confirmação do pagamento, você recebe a página de instruções imediatamente e sua chave de ativação pessoal (DSP1-...) é enviada para o e-mail da compra. Cole a chave no DubSync Pro. Uma licença cobre um titular e até dois computadores pessoais na versão 1.x. Para pedir reembolso, envie o número do pedido ao suporte. A política prevê 7 dias no Brasil e 14 dias na UE, mesmo após ativação, preservando direitos mais favoráveis.']
 ];
 const documents=[
  ['EULA','EULA','EULA'],['PRIVACY-POLICY','Privacy Policy','Política de privacidade'],
@@ -81,11 +81,11 @@ function external(value){
   try{const url=new URL(value);return url.protocol==='https:'?url.href:null}catch{return null}
 }
 function offer(){
-  const br=market==='BR',url=external(br?CHECKOUT_URL_BR:CHECKOUT_URL_INTL);
+  const br=market==='BR',url=(br && external(CHECKOUT_URL_BR)) || external(CHECKOUT_URL_INTL);
   all('[data-country]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.country===market));
   set('#price',br?'R$ 99,90':'US$ 29');
   $('.amount del').hidden=$('.offer').hidden=br;
-  $('#buy').href=url||'mailto:'+email+'?subject='+encodeURIComponent('DubSync Pro 1.x · '+market);
+  $('#buy-header').href=$('#buy').href=url||'mailto:'+email+'?subject='+encodeURIComponent('DubSync Pro 1.x · '+market);
   set('#buy span',url?t('Get Pro','Comprar Pro'):t('Contact sales','Falar com a equipe'));
   set('#availability',url?'':t('Online checkout is unavailable. Email us for purchase details.','Checkout indisponível. Fale conosco por e-mail para saber como comprar.'));
 }

@@ -11,7 +11,7 @@
 <link rel="preload" href="assets/fonts/SpaceGrotesk.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="stylesheet" href="styles.css">
 <script defer src="assets/legal/documents.js"></script>
-<script defer src="app.js"></script>
+<script defer src="app.js?v=studio-checkout-1"></script>
 </head>
 <body id="overview">
 <a class="skip" href="#main" data-pt="Ir para o conteúdo">Skip to content</a>
@@ -29,7 +29,7 @@
       <div class="languages" role="group" aria-label="Language / Idioma">
         <button data-lang="en" aria-pressed="true" lang="en">EN</button><i></i><button data-lang="pt" aria-pressed="false" lang="pt">PT</button>
       </div>
-      <a class="btn compact" href="#pricing"><span data-pt="Comprar Pro">Get Pro</span><i data-icon="up"></i></a>
+      <a class="btn compact" id="buy-header" href="https://dubsyncpro.gumroad.com/l/studio"><span data-pt="Comprar Pro">Get Pro</span><i data-icon="up"></i></a>
       <button id="menu" aria-expanded="false" aria-controls="navigation" aria-label="Menu"><i data-icon="menu"></i></button>
     </div>
   </div>
@@ -142,8 +142,8 @@
 <h3>Pro Studio Edition</h3>
 <div class="amount"><strong id="price">US$ 29</strong> <del>US$ 39</del></div>
 <div class="offer" data-pt="Preço de lançamento">Launch price</div>
-<p data-pt="Pagamento único pela versão 1.x. Use em até 2 computadores pessoais. Assim que o pagamento é confirmado, a chave aparece na tela e também é enviada por e-mail.">Pay once for version 1.x. Use it on up to 2 personal computers. Your key appears on screen immediately after payment and is also sent by email.</p>
-<a class="btn primary" id="buy"><span data-pt="Comprar Pro">Get Pro</span><i data-icon="up"></i></a>
+<p data-pt="Pagamento único pela versão 1.x. Use em até 2 computadores pessoais. Após a confirmação do pagamento, você recebe a página de instruções imediatamente e sua chave de ativação pessoal (DSP1-...) é enviada para o e-mail da compra.">Pay once for version 1.x. Use it on up to 2 personal computers. Once your payment is confirmed, you get immediate access to the instructions page. Your personal activation key (DSP1-...) is sent to the email address you used for your purchase.</p>
+<a class="btn primary" id="buy" href="https://dubsyncpro.gumroad.com/l/studio"><span data-pt="Comprar Pro">Get Pro</span><i data-icon="up"></i></a>
 <p id="availability" class="small" aria-live="polite"></p>
 </div></div>
 <p class="note" data-pt="¹ Em MKV ou MP4 compatível, o vídeo é copiado e as duas faixas de áudio selecionadas são codificadas em AAC. Legendas e capítulos ficam de fora.">¹ For compatible MKV or MP4 files, the video is copied and the two selected audio tracks are encoded in AAC. Subtitles and chapters are omitted.</p>
