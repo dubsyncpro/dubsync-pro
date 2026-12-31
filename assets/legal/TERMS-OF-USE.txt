@@ -1,0 +1,53 @@
+[pt-BR]
+DubSync Pro 1.x • Termos de uso
+
+DubSync Pro Studio · Santo André - SP, Brasil
+Suporte, privacidade e reembolso: dubsyncpro.support@gmail.com
+Pagamento único para a versão 1.x. O titular pode usar a licença em até 2 computadores pessoais. A chave será enviada ao e-mail da compra em até 24 horas após a confirmação do pagamento. Garantimos o arrependimento em 7 dias no Brasil e 14 dias na União Europeia, mesmo após a ativação, sem reduzir prazos ou direitos legais mais favoráveis.
+
+O produto é uma ferramenta local para Windows x64. A licença, o preço, a moeda, os tributos cobrados, a entrega e os canais de contato são os informados antes da compra. O pagamento ocorre fora do aplicativo. Após a confirmação, guarde a chave recebida e o comprovante. Não envie sua chave ao suporte.
+
+Como usar
+Use uma referência de pelo menos dois minutos, com áudio, e uma dublagem do mesmo corte. Trabalhe com arquivos locais em disco com espaço livre e suporte a links físicos, como NTFS. A demonstração permite verificar 30 segundos. A exportação integral exige Pro e sincronia confirmada.
+
+Limitações
+O resultado é uma estimativa acústica por amostragem. O programa ajusta o tempo e a velocidade global. Cortes, diálogo livre e efeitos compartilhados podem causar erros. Confira início, meio e fim. A ferramenta não gera traduções. A exportação de vídeo copia a imagem e inclui as duas faixas de áudio selecionadas em AAC. Outras faixas, legendas e capítulos não são preservados. A compatibilidade depende do contêiner e do codec.
+
+Responsabilidades
+Você deve ter autorização para processar e publicar o material. O fornecedor responde na forma da lei. O contrato de licença, a política de privacidade e a de reembolso complementam estes termos. Alterações futuras respeitam a oferta aceita e os direitos adquiridos.
+
+[en-US]
+DubSync Pro 1.x • Terms of use
+
+DubSync Pro Studio · Santo André - SP, Brasil
+Support, privacy and refunds: dubsyncpro.support@gmail.com
+One-time payment for version 1.x. The license holder may use it on up to 2 personal computers. We will email the key to the purchase address within 24 hours of payment confirmation. We guarantee withdrawal within 7 days in Brazil and 14 days in the European Union, even after activation. More favorable statutory rights and deadlines still apply.
+
+This is a local Windows x64 tool. License, price, currency, collected taxes, delivery and contact details are as disclosed before purchase. Payment takes place outside the app. Keep the key and receipt after confirmation. Do not send your key to support.
+
+Using the application
+Use a reference video with sound at least two minutes long and dubbed audio for the same edit. Use local files and a disk with sufficient free space and hard link support such as NTFS. Demo offers a 30-second check. Full export requires Pro and confirmed sync.
+
+Limits
+Results are acoustic estimates from samples. The software adjusts global timing and speed. Cuts, free narration and shared effects can cause errors. Review the beginning, middle and end. The app does not generate translations. Video exports copy the video stream and include two selected tracks in AAC. Extra tracks, subtitles and chapters are omitted. Compatibility depends on codec and container.
+
+Responsibilities
+Obtain permission to process and publish your material. The supplier remains responsible as required by law. The license, privacy and refund policies supplement these terms. Future changes respect the accepted offer and accrued rights.
+
+[es-419]
+DubSync Pro 1.x • Términos de uso
+
+DubSync Pro Studio · Santo André - SP, Brasil
+Soporte, privacidad y reembolsos: dubsyncpro.support@gmail.com
+Pago único para la versión 1.x. El titular puede usar la licencia en hasta 2 computadoras personales. Enviaremos la clave al correo de compra dentro de las 24 horas posteriores a la confirmación del pago. Garantizamos el desistimiento en 7 días en Brasil y 14 días en la Unión Europea, incluso tras la activación. Se mantienen los derechos y plazos legales más favorables.
+
+Esta herramienta local funciona en Windows x64. La licencia, el precio, la moneda, los impuestos cobrados, la entrega y los datos de contacto se detallan antes de la compra. El pago se realiza fuera de la aplicación. Conserva la clave y el recibo tras la confirmación. No envíes tu clave a soporte.
+
+Uso de la aplicación
+Elige un video de referencia con audio de al menos dos minutos y un doblaje de la misma edición. Usa archivos locales y un disco con espacio libre y soporte de enlaces físicos, como NTFS. La demostración ofrece una vista previa de 30 segundos. La exportación completa requiere Pro y sincronización confirmada.
+
+Límites
+El resultado es una estimación acústica por muestreo. El programa ajusta el tiempo y la velocidad global. Los cortes, la narración libre y los efectos compartidos pueden provocar errores. Revisa el inicio, el medio y el final. La aplicación no genera traducciones. Las exportaciones de video copian la imagen e incluyen las dos pistas seleccionadas en AAC. Se omiten pistas adicionales, subtítulos y capítulos. La compatibilidad depende del códec y el contenedor.
+
+Responsabilidades
+Obtén permiso para procesar y publicar tus archivos. El proveedor responde conforme a la ley. La licencia y las políticas de privacidad y reembolso complementan estos términos. Los cambios futuros respetarán la oferta aceptada y los derechos adquiridos.

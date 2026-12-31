@@ -1,0 +1,65 @@
+[pt-BR]
+DubSync Pro 1.x • Contrato de licença de uso
+
+DubSync Pro Studio · Santo André - SP, Brasil
+Suporte, privacidade e reembolso: dubsyncpro.support@gmail.com
+Pagamento único para a versão 1.x. O titular pode usar a licença em até 2 computadores pessoais. A chave será enviada ao e-mail da compra em até 24 horas após a confirmação do pagamento. Garantimos o arrependimento em 7 dias no Brasil e 14 dias na União Europeia, mesmo após a ativação, sem reduzir prazos ou direitos legais mais favoráveis.
+
+1. Partes e alcance
+O titular do DubSync Pro, identificado na oferta e na confirmação do pedido, concede ao comprador identificado na licença uma autorização não exclusiva para usar o aplicativo. O vendedor e o canal de atendimento constam da oferta ou do pedido. Leia as condições antes de adquirir a licença.
+
+2. Demonstração e Pro
+A demonstração permite analisar arquivos e exportar os primeiros 30 segundos quando a sincronização for confirmada. A licença Pro permite a exportação integral para projetos próprios ou de clientes, inclusive comerciais. A licença é de uso do titular. A versão principal 1 pode ser usada por prazo indeterminado após pagamento, ressalvados reembolso ou resolução válida. Versões principais futuras e serviços personalizados dependem de oferta própria. Os direitos legais de atualização e suporte permanecem aplicáveis.
+
+3. Titularidade e limites
+Proteja o código de ativação e mantenha uma cópia de segurança. Não revenda, publique ou compartilhe chaves, nem redistribua o aplicativo proprietário sem autorização. Respeitam-se as exceções previstas em lei. Componentes de terceiros seguem suas próprias licenças. Nenhuma cláusula limita os direitos concedidos por essas licenças.
+
+4. Sua mídia
+Você conserva os direitos sobre sua criação. A licença não confere direitos sobre material de terceiros. Use arquivos autorizados, guarde os originais e verifique o resultado antes de entregar ou publicar.
+
+5. Encerramento
+Você pode parar de usar e remover o programa. Em caso de reembolso integral da licença, cesse o uso Pro e exclua a chave. Continuam válidas as garantias legais e demais proteções obrigatórias do consumidor.
+
+[en-US]
+DubSync Pro 1.x • End user license agreement
+
+DubSync Pro Studio · Santo André - SP, Brasil
+Support, privacy and refunds: dubsyncpro.support@gmail.com
+One-time payment for version 1.x. The license holder may use it on up to 2 personal computers. We will email the key to the purchase address within 24 hours of payment confirmation. We guarantee withdrawal within 7 days in Brazil and 14 days in the European Union, even after activation. More favorable statutory rights and deadlines still apply.
+
+1. Scope
+The DubSync Pro rights holder identified in the offer and order confirmation grants the named licensee a nonexclusive right to use the application. The offer or receipt identifies the seller and support channel. Review these terms before purchase.
+
+2. Demo and Pro
+Demo allows analysis and export of the first 30 seconds after a confirmed match. Pro allows full export for personal and client projects, including commercial work. The license is for the named licensee. Once paid, major version 1 may be used indefinitely unless refunded or lawfully terminated. Future major versions and custom services are sold separately where offered. Statutory update and support rights remain in force.
+
+3. Ownership and restrictions
+Keep a backup of your activation code and protect it. Do not resell, publish or share keys or redistribute the proprietary application without permission. Statutory exceptions apply. Third-party components retain their own licenses. Nothing in these terms limits rights granted by those licenses.
+
+4. Your media
+You retain rights to your work. This license grants no rights in third-party media. Use authorized material, keep originals and check outputs before delivery or publication.
+
+5. Termination
+You can stop using and uninstall the software. If your license is fully refunded, stop using Pro and delete the key. Mandatory consumer protections and statutory warranties remain in force.
+
+[es-419]
+DubSync Pro 1.x • Contrato de licencia de uso
+
+DubSync Pro Studio · Santo André - SP, Brasil
+Soporte, privacidad y reembolsos: dubsyncpro.support@gmail.com
+Pago único para la versión 1.x. El titular puede usar la licencia en hasta 2 computadoras personales. Enviaremos la clave al correo de compra dentro de las 24 horas posteriores a la confirmación del pago. Garantizamos el desistimiento en 7 días en Brasil y 14 días en la Unión Europea, incluso tras la activación. Se mantienen los derechos y plazos legales más favorables.
+
+1. Alcance
+El titular de DubSync Pro identificado en la oferta y en la confirmación del pedido concede al comprador indicado en la licencia un derecho no exclusivo de uso. La oferta o el recibo identifican al vendedor y al canal de atención. Lee las condiciones antes de comprar.
+
+2. Demostración y Pro
+La demostración permite analizar y exportar los primeros 30 segundos tras confirmar la sincronización. Pro permite la exportación completa para proyectos propios o de clientes, incluidos los comerciales. La licencia es para uso del titular. Una vez pagada, la versión principal 1 se puede usar por tiempo indefinido, salvo reembolso o terminación válida. Las versiones principales futuras y los servicios personalizados se ofrecen por separado. Se conservan los derechos legales de actualización y soporte.
+
+3. Derechos y restricciones
+Protege la clave y conserva una copia de seguridad. No revendas, publiques ni compartas claves ni redistribuyas la aplicación propietaria sin autorización. Se respetan las excepciones legales. Los componentes de terceros conservan sus propias licencias y todos los derechos que estas otorgan.
+
+4. Tus archivos
+Conservas los derechos sobre tu obra. Esta licencia no otorga derechos sobre material de terceros. Utiliza archivos autorizados, conserva los originales y revisa el resultado antes de entregarlo o publicarlo.
+
+5. Finalización
+Puedes dejar de usar el programa y desinstalarlo. Si recibes un reembolso total de la licencia, deja de usar Pro y elimina la clave. Se mantienen todas las garantías y protecciones obligatorias del consumidor.

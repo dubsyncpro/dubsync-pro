@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#060910">
+<title>DubSync Pro — Studio Edition | Offline dubbing sync for Windows</title>
+<meta name="description" content="Align an existing dub to your video offline on Windows. Check timing, correct PAL speed differences and export a free 30-second preview.">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="preload" as="image" href="assets/post-studio.webp" fetchpriority="high">
+<link rel="preload" href="assets/fonts/SpaceGrotesk.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="styles.css">
+<script defer src="assets/legal/documents.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body id="overview">
+<a class="skip" href="#main" data-pt="Ir para o conteúdo">Skip to content</a>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#overview"><img src="assets/logo.svg" width="41" height="39" alt="">DubSync <b>Pro</b></a>
+    <nav id="navigation">
+      <a href="#overview" class="current" data-pt="Visão geral">Overview</a>
+      <a href="#lab">Sync Lab</a>
+      <a href="#workflow" data-pt="Como usar">Workflow</a>
+      <a href="#pricing" data-pt="Preços">Pricing</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <div class="right">
+      <div class="languages" role="group" aria-label="Language / Idioma">
+        <button data-lang="en" aria-pressed="true" lang="en">EN</button><i></i><button data-lang="pt" aria-pressed="false" lang="pt">PT</button>
+      </div>
+      <a class="btn compact" href="#pricing"><span data-pt="Comprar Pro">Get Pro</span><i data-icon="up"></i></a>
+      <button id="menu" aria-expanded="false" aria-controls="navigation" aria-label="Menu"><i data-icon="menu"></i></button>
+    </div>
+  </div>
+  <div id="page-progress"></div>
+</header>
+<main id="main">
+  <section class="hero" aria-labelledby="headline">
+    <div class="portrait"><img src="assets/post-studio.webp" alt="" fetchpriority="high" width="1672" height="941"></div>
+    <div class="wrap opening">
+      <div class="headline">
+        <div class="kicker"><i data-icon="wave"></i>Studio Edition <span>v1.0.0</span></div>
+        <h1 id="headline"><span data-pt="Idiomas diferentes.">Different languages.</span><br><strong data-pt="Uma só linha do tempo.">One timeline.</strong></h1>
+        <p data-pt="Alinhe dublagens ao vídeo original. O DubSync Pro detecta atrasos e corrige diferenças de velocidade no seu computador, mesmo entre idiomas.">Sync dubbed audio to your original video. DubSync Pro detects delays and corrects playback speed across languages, entirely offline.</p>
+        <div class="cta">
+          <a class="btn primary" href="#download"><i data-icon="windows"></i><span data-pt="Baixar grátis">Download free</span></a>
+          <button class="btn secondary" id="watch" aria-haspopup="dialog" aria-controls="film"><i data-icon="play"></i><span data-pt="Ver vídeo">Watch film</span><time>0:35</time></button>
+        </div>
+        <div class="platform"><span>Windows x64</span><i></i><span data-pt="Prévia grátis de 30 s">Free 30s preview</span><i></i><span data-pt="Sem cartão">No credit card</span></div>
+      </div>
+    </div>
+    <div class="signal" aria-hidden="true">
+      <div class="audio-grid"><canvas id="signal"></canvas>
+        <span class="tag original">EN</span><span class="tag dub">PT</span>
+        <div class="cursor"><span>00:00:08:12</span></div>
+      </div>
+    </div>
+  </section>
+  <section id="lab" class="wrap block">
+    <div class="sectionhead">
+      <div>
+        <div class="eyebrow"><i></i><span data-pt="Demonstração interativa">Interactive demo</span></div>
+        <h2>Sync Lab</h2>
+      </div>
+      <div class="scenarios" role="group" aria-label="Sync Lab">
+        <button data-case="0" aria-pressed="true"><i data-icon="wave"></i><span data-pt="Entre idiomas">Cross-language</span></button>
+        <button data-case="1" aria-pressed="false"><i data-icon="speed"></i><span data-pt="Correção PAL">PAL correction</span></button>
+        <button data-case="2" aria-pressed="false"><i data-icon="cut"></i><span data-pt="Cortes diferentes">Cut detection</span></button>
+      </div>
+    </div>
+    <div class="console">
+      <div class="scope">
+        <div class="scope-head">
+          <div class="toggle">
+            <button data-align="0" aria-pressed="false" data-pt="Antes">Before</button>
+            <button data-align="1" aria-pressed="true" data-pt="Depois">After</button>
+          </div>
+          <button class="replay" id="simulate"><i data-icon="replay"></i><span data-pt="Repetir">Replay</span></button>
+        </div>
+        <div class="tracks">
+          <div class="legend"><span><i data-icon="film"></i> EN</span><span><i data-icon="mic"></i> PT</span></div>
+          <div class="grid">
+            <canvas id="scope" aria-hidden="true"></canvas>
+            <div class="scrub"><span id="timecode"></span></div>
+            <input type="range" min="0" max="1000" step="1" value="500" id="seek" aria-label="Timeline">
+          </div>
+        </div>
+        <div class="timeline-note"><i data-icon="move"></i><span data-pt="Arraste o cursor para comparar as duas faixas.">Drag the playhead to compare the tracks.</span></div>
+      </div>
+      <article aria-live="polite" aria-atomic="true">
+        <div id="status"></div>
+        <h3 id="case-title"></h3>
+        <p id="case-body"></p>
+        <dl id="metrics"></dl>
+      </article>
+    </div>
+    <p class="note"><i data-icon="info"></i><span data-pt="Ondas ilustrativas com diferenças de tempo ampliadas. As medições são de um teste com um vídeo em inglês de 16 min 52 s e faixas em português. Os resultados variam conforme o material.">Illustrative waveforms with timing differences exaggerated for visibility. Measurements come from a specific test using a 16 min 52 s English video and Portuguese tracks. Results vary by source.</span></p>
+  </section>
+  <section id="workflow" class="band">
+    <div class="wrap workflow block">
+      <div>
+        <div class="eyebrow"><i></i><span data-pt="Tour pelo aplicativo">Product tour</span></div>
+        <h2 data-pt="Do arquivo à exportação">From files to final cut</h2>
+        <div class="steps">
+          <button data-step="1" aria-pressed="false"><span>01</span><strong data-pt="Escolha as faixas">Choose your tracks</strong><i data-icon="plus"></i></button>
+          <p data-pt="Selecione um vídeo com o som original e a dublagem da mesma edição. Confira o idioma, a duração e os canais.">Select a video with its original sound and an existing dub of the same edit. Check the language, duration and channels.</p>
+          <button data-step="2" aria-pressed="false"><span>02</span><strong data-pt="Confira a sincronia">Check the match</strong><i data-icon="plus"></i></button>
+          <p data-pt="Confira o deslocamento, a velocidade e as amostras concordantes. Ouça a prévia e ajuste os milissegundos se necessário.">Review the offset, speed and matching windows. Listen to the preview and fine-tune the timing in milliseconds if needed.</p>
+          <button data-step="3" aria-pressed="false"><span>03</span><strong data-pt="Exporte o resultado">Export the result</strong><i data-icon="plus"></i></button>
+          <p data-pt="Com a sincronia confirmada, salve WAV ou AAC. Em MP4 ou MKV compatível, o vídeo é copiado sem recodificação.">Once sync is confirmed, save WAV or AAC. For compatible MP4 and MKV files, the video stream is copied without re-encoding.</p>
+        </div>
+      </div>
+      <div class="monitor">
+        <div class="monitor-bar"><img width="23" height="21" src="assets/logo.svg" alt="">DubSync Pro <span>Studio Edition</span><button id="reset" aria-haspopup="dialog" aria-controls="tour-view"><i data-icon="fit"></i><span data-pt="Visão geral">Full view</span></button></div>
+        <button class="screen" aria-haspopup="dialog" aria-controls="tour-view"><img id="product" loading="lazy" width="2880" height="1488" src="assets/tour/en-2.png" alt="DubSync Pro"></button>
+      </div>
+    </div>
+  </section>
+  <section id="download"><div class="wrap download">
+<div>
+<div class="eyebrow"><i></i> Windows x64</div>
+<h2 data-pt="Teste com seus arquivos">Try it on your own footage</h2>
+<p data-pt="Analise quantas faixas quiser. Quando a sincronia for confirmada, exporte os primeiros 30 segundos grátis.">Analyze as many tracks as you like. Once sync is confirmed, export the first 30 seconds for free.</p>
+<p class="small" data-pt="Extraia o ZIP e abra DubSync Pro.exe. Use uma referência de pelo menos 2 minutos e uma pasta local com suporte a links físicos, como NTFS.">Extract the ZIP and open DubSync Pro.exe. Use a reference at least 2 minutes long and a local folder that supports hard links, such as NTFS.</p>
+</div>
+<div class="package">
+<div class="file"><i data-icon="windows"></i><div>DubSync Pro · Studio Edition <small data-pt="v1.0.0  /  Windows x64  /  282,86 MB">v1.0.0  /  Windows x64  /  282.86 MB</small></div></div>
+<a class="btn primary" id="zip" href="mailto:dubsyncpro.support@gmail.com?subject=DubSync%20Pro%20Windows%20x64"><i data-icon="download"></i><span data-pt="Baixar grátis para Windows">Free download for Windows</span></a>
+<div class="hash">SHA-256 <button id="copy"><i data-icon="copy"></i><span aria-live="polite" data-pt="Copiar">Copy</span></button></div>
+<code id="checksum">8883AF2976CB4E81A5E3D412104A41BD91046FE41F29F6822A0A6D1EF7C42317</code>
+<div class="compliance">FFmpeg &amp; FFprobe · <a href="assets/legal/LGPL-3.0.txt" target="_blank" rel="noopener">LGPL v3+</a> · <a href="assets/legal/THIRD-PARTY-NOTICES.txt" data-doc="THIRD-PARTY-NOTICES" data-pt="Avisos e código-fonte">Notices &amp; source</a></div>
+</div></div></section>
+<section class="wrap block" id="pricing">
+<div class="eyebrow"><i></i><span data-pt="Preços e licença">Pricing &amp; licensing</span></div>
+<h2 data-pt="Escolha sua edição">Choose your edition</h2>
+<div class="pricegrid">
+<table><thead><tr><th data-pt="Recursos">Features</th><th data-pt="Grátis">Free</th><th>Pro <span>Studio Edition</span></th></tr></thead>
+<tbody id="compare"></tbody></table>
+<div class="purchase">
+<div class="market"><button data-country="INTL" aria-pressed="true" data-pt="Internacional">International</button><button data-country="BR" aria-pressed="false" data-pt="Brasil">Brazil</button></div>
+<h3>Pro Studio Edition</h3>
+<div class="amount"><strong id="price">US$ 29</strong> <del>US$ 39</del></div>
+<div class="offer" data-pt="Preço de lançamento">Launch price</div>
+<p data-pt="Pagamento único pela versão 1.x. Use em até 2 computadores pessoais. Assim que o pagamento é confirmado, a chave aparece na tela e também é enviada por e-mail.">Pay once for version 1.x. Use it on up to 2 personal computers. Your key appears on screen immediately after payment and is also sent by email.</p>
+<a class="btn primary" id="buy"><span data-pt="Comprar Pro">Get Pro</span><i data-icon="up"></i></a>
+<p id="availability" class="small" aria-live="polite"></p>
+</div></div>
+<p class="note" data-pt="¹ Em MKV ou MP4 compatível, o vídeo é copiado e as duas faixas de áudio selecionadas são codificadas em AAC. Legendas e capítulos ficam de fora.">¹ For compatible MKV or MP4 files, the video is copied and the two selected audio tracks are encoded in AAC. Subtitles and chapters are omitted.</p>
+</section>
+<section id="faq" class="wrap block">
+<div><div class="eyebrow"><i></i><span data-pt="Suporte">Support</span></div><h2 data-pt="Dúvidas frequentes">Frequently asked questions</h2><a href="mailto:dubsyncpro.support@gmail.com">dubsyncpro.support@gmail.com</a></div>
+<div id="questions"></div>
+</section>
+</main>
+<footer><div class="wrap">
+<div class="footrow"><a class="brand" href="#overview"><img src="assets/logo.svg" width="38" height="36" alt="">DubSync <b>Pro</b></a>
+<a class="top" href="#overview"><span data-pt="Voltar ao topo">Back to top</span> ↑</a></div>
+<div class="links" id="legal"></div>
+<div class="address">© 2026 DubSync Pro Studio · Santo André - SP, Brasil · <a href="mailto:dubsyncpro.support@gmail.com">dubsyncpro.support@gmail.com</a></div>
+</div></footer>
+<dialog id="legal-view" aria-labelledby="doc-title"><div class="dialogbar"><h3 id="doc-title"></h3><form method="dialog"><button aria-label="Close" id="close"><i data-icon="close"></i></button></form></div>
+<div class="paper" tabindex="0"><div id="source"></div><div id="text"></div><a id="original" target="_blank" rel="noopener" data-pt="Abrir arquivo completo">Open complete file</a></div>
+</dialog>
+<dialog id="tour-view" aria-labelledby="tour-title">
+  <div class="dialogbar">
+    <h3 id="tour-title"></h3>
+    <button id="zoom" aria-pressed="false" aria-controls="full-product">100%</button>
+    <form method="dialog"><button id="exit-tour" aria-label="Close" autofocus><i data-icon="close"></i></button></form>
+  </div>
+  <div class="viewer" tabindex="0"><img id="full-product" alt=""></div>
+</dialog>
+<dialog id="film" aria-labelledby="film-title">
+  <div class="dialogbar"><h3 id="film-title">DubSync Pro <span>Studio Edition</span></h3><form method="dialog"><button aria-label="Close" id="stop"><i data-icon="close"></i></button></form></div>
+  <video id="video" controls playsinline preload="none" poster="assets/studio.webp" src="assets/Comercial-DubSync-Pro-Web.mp4" aria-label="DubSync Pro Studio Edition"></video>
+  <a hidden id="videoError" href="assets/Comercial-DubSync-Pro-Web.mp4" download data-pt="Baixar comercial em MP4">Download MP4 film</a>
+</dialog>
+</body></html>

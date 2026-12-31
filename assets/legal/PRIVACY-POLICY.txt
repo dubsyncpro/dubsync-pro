@@ -1,0 +1,56 @@
+[pt-BR]
+DubSync Pro 1.x • Política de privacidade
+
+DubSync Pro Studio · Santo André - SP, Brasil
+Suporte, privacidade e reembolso: dubsyncpro.support@gmail.com
+Pagamento único para a versão 1.x. O titular pode usar a licença em até 2 computadores pessoais. A chave será enviada ao e-mail da compra em até 24 horas após a confirmação do pagamento. Garantimos o arrependimento em 7 dias no Brasil e 14 dias na União Europeia, mesmo após a ativação, sem reduzir prazos ou direitos legais mais favoráveis.
+
+Processamento no computador
+O aplicativo abre os arquivos que você escolhe. FFmpeg e FFprobe processam caminhos, metadados, faixas e amostras no computador para ler, alinhar e exportar mídia. Esta versão não envia a mídia ao fornecedor nem inclui telemetria de uso. O áudio de análise é mantido em memória durante o processamento. A exportação cria um arquivo temporário na pasta de destino. Uma interrupção abrupta pode deixar um arquivo .dubsync- nessa pasta.
+
+Dados armazenados
+O aplicativo consulta o idioma do sistema e grava a escolha em language.json no perfil local. Ao ativar, grava o código assinado em license.json. Ele contém nome, e-mail, identificador, produto, plano e versão. A assinatura autentica esses dados, que são legíveis. A validação ocorre offline. Proteja a conta do Windows e guarde a chave em local seguro. O sistema e o Electron podem manter preferências, caches e registros locais. Pastas sincronizadas por serviços externos seguem suas próprias configurações.
+
+Compra, atendimento e controle
+O responsável pela emissão está identificado na oferta. Nome, e-mail e dados do pedido servem para executar o contrato, emitir a licença e atender solicitações. Registros fiscais são mantidos pelos prazos legais. Dados de atendimento ficam pelo prazo necessário à solicitação e à defesa regular de direitos. A loja e os serviços de pagamento ou e-mail indicados na compra podem tratar dados em outros países sob suas próprias políticas. O aplicativo não coleta dados de cartão.
+
+Seus direitos
+Para solicitar acesso, correção, portabilidade ou exclusão, exercer outros direitos aplicáveis ou contestar o tratamento, use o contato de privacidade ou suporte indicado na oferta ou no recibo. Você pode recorrer à autoridade competente. Com o programa fechado, é possível apagar language.json e license.json do perfil. A remoção da licença local exige reativação e não apaga registros legais da compra. Mídias e exportações ficam sob seu controle.
+
+[en-US]
+DubSync Pro 1.x • Privacy policy
+
+DubSync Pro Studio · Santo André - SP, Brasil
+Support, privacy and refunds: dubsyncpro.support@gmail.com
+One-time payment for version 1.x. The license holder may use it on up to 2 personal computers. We will email the key to the purchase address within 24 hours of payment confirmation. We guarantee withdrawal within 7 days in Brazil and 14 days in the European Union, even after activation. More favorable statutory rights and deadlines still apply.
+
+Local processing
+The app opens files you choose. FFmpeg and FFprobe process paths, metadata, tracks and samples locally to inspect, align and export media. This version does not upload your media to the provider or include usage analytics. Analysis audio stays in memory during processing. Export creates a temporary file in the destination folder. An abrupt interruption may leave a .dubsync- file there.
+
+Local storage
+The app reads the system locale and stores your language choice in language.json in the local profile. Activation stores a signed code in license.json. It contains your name, email, identifier, product, plan and version. The signature authenticates readable data. Verification is offline. Protect your Windows account and keep a secure backup of your key. Windows and Electron may retain local settings, caches and logs. External folder sync services follow your own settings.
+
+Orders and support
+The offer identifies the license issuer. Name, email and order details are used to perform the contract, issue licenses and handle requests. Tax records are kept for mandatory periods. Support records are kept as needed to handle the request and establish or defend legal claims. The store and payment or email providers disclosed at purchase may process data abroad under their own policies. The app does not collect card data.
+
+Your choices
+Request access, correction, portability, deletion or other applicable rights, or object to processing, through the privacy or support contact in the offer or receipt. You may contact the competent supervisory authority. With the app closed you can remove language.json and license.json from the profile. Removing the local license requires reactivation and does not delete legally required purchase records. You control your media and exports.
+
+[es-419]
+DubSync Pro 1.x • Política de privacidad
+
+DubSync Pro Studio · Santo André - SP, Brasil
+Soporte, privacidad y reembolsos: dubsyncpro.support@gmail.com
+Pago único para la versión 1.x. El titular puede usar la licencia en hasta 2 computadoras personales. Enviaremos la clave al correo de compra dentro de las 24 horas posteriores a la confirmación del pago. Garantizamos el desistimiento en 7 días en Brasil y 14 días en la Unión Europea, incluso tras la activación. Se mantienen los derechos y plazos legales más favorables.
+
+Procesamiento local
+La aplicación abre los archivos que eliges. FFmpeg y FFprobe procesan rutas, metadatos, pistas y muestras en tu equipo para analizar, sincronizar y exportar. Esta versión no envía tus archivos al proveedor ni incluye analítica de uso. Las muestras se mantienen en memoria durante el análisis. Al exportar se crea un archivo temporal en la carpeta de destino. Una interrupción abrupta puede dejar allí un archivo .dubsync-.
+
+Almacenamiento local
+La aplicación consulta el idioma del sistema y guarda tu elección en language.json en el perfil local. Al activar guarda un código firmado en license.json con nombre, correo, identificador, producto, plan y versión. La firma autentica los datos, que son legibles. La verificación es local. Protege tu cuenta de Windows y conserva una copia segura de la clave. Windows y Electron pueden conservar preferencias, cachés y registros locales. La sincronización externa de carpetas depende de tu configuración.
+
+Compra y atención
+La oferta identifica al emisor. El nombre, el correo y los datos del pedido se usan para ejecutar el contrato, emitir la licencia y atender solicitudes. Los registros fiscales se conservan por los plazos legales. Los de atención se guardan mientras sean necesarios para gestionar la solicitud y ejercer o defender derechos. La tienda y los proveedores de pagos o correo indicados en la compra pueden procesar datos en otros países conforme a sus políticas. La aplicación no recopila datos de tarjetas.
+
+Tus derechos
+Solicita acceso, rectificación, portabilidad, eliminación u otros derechos aplicables, o presenta una oposición, mediante el contacto de privacidad o soporte de la oferta o del recibo. Puedes recurrir a la autoridad competente. Con la aplicación cerrada puedes borrar language.json y license.json de tu perfil. Borrar la licencia local requiere reactivación y no elimina los registros de compra exigidos por ley. Tú controlas los archivos y las exportaciones.
