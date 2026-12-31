@@ -1,7 +1,7 @@
 // Deployment settings. Use public HTTPS URLs for the ZIP and both checkout pages.
 const CHECKOUT_URL_INTL = "https://dubsyncpro.gumroad.com/l/studio";
 const CHECKOUT_URL_BR = "https://mpago.la/1yVzCRk";
-const DOWNLOAD_ZIP_URL = "https://github.com/darkk2493/dubsync-pro/releases/download/v1.0.0/DubSync-Pro-1.0.0-Windows-x64.zip";
+const DOWNLOAD_ZIP_URL = "https://github.com/dubsyncpro/dubsync-pro/releases/download/v1.0.0/DubSync-Pro-1.0.0-Windows-x64.zip";
 const FFMPEG_SOURCE_URL = ""; // Optional mirror of the complete corresponding sources.
 const email='dubsyncpro.support@gmail.com';
 const $=s=>document.querySelector(s), all=s=>[...document.querySelectorAll(s)];

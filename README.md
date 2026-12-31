@@ -2,7 +2,7 @@
 
 Align an existing dub with the original video on Windows x64. DubSync Pro compares shared sounds across the two recordings to estimate timing and playback speed, even when the spoken languages differ. Analysis and export run locally.
 
-[Official website](https://darkk2493.github.io/dubsync-pro/) · [Download for Windows x64](https://github.com/darkk2493/dubsync-pro/releases/download/v1.0.0/DubSync-Pro-1.0.0-Windows-x64.zip) · [Release notes](https://github.com/darkk2493/dubsync-pro/releases/tag/v1.0.0)
+[Official website](https://dubsyncpro.github.io/dubsync-pro/) · [Download for Windows x64](https://github.com/dubsyncpro/dubsync-pro/releases/download/v1.0.0/DubSync-Pro-1.0.0-Windows-x64.zip) · [Release notes](https://github.com/dubsyncpro/dubsync-pro/releases/tag/v1.0.0)
 
 ## Features
 
@@ -14,7 +14,7 @@ Align an existing dub with the original video on Windows x64. DubSync Pro compar
 
 ## Get started
 
-1. Download the [v1.0.0 ZIP](https://github.com/darkk2493/dubsync-pro/releases/download/v1.0.0/DubSync-Pro-1.0.0-Windows-x64.zip) and extract the entire archive to a local folder.
+1. Download the [v1.0.0 ZIP](https://github.com/dubsyncpro/dubsync-pro/releases/download/v1.0.0/DubSync-Pro-1.0.0-Windows-x64.zip) and extract the entire archive to a local folder.
 2. Open **DubSync Pro.exe**. Select a reference video at least two minutes long and a dubbed track from the same edit.
 3. Analyze the match and review the diagnostics. The free edition includes unlimited analysis and a 30-second preview after confirmation. Activate Pro for full-length export.
 
